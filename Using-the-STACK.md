@@ -1,4 +1,4 @@
-#The STACK#
+# The STACK #
 
 The simplest way to something on the processor is to do it the processor's way.  The processor uses the stack.
 
