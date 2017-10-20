@@ -4,7 +4,7 @@ Typically, FORTH only supports integer math.  In the old days, micro-processors 
 
 The current processor supports hardware float, and so does the compiler.  So Sal put it into YRShell.  There are only a couple of considerations for using float, its actually pretty easy once you get the hang of it.
 
-# Review: INTERGERS *
+# Review: INTEGERS #
 
 First a refresher on integer math.  Type in several numbers separated by spaces:  
 
