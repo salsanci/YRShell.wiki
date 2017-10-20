@@ -37,8 +37,7 @@ see your number displayed for you:
 
 ` 3 ` ` 5 ` ` 13 ` `23` `199` ` 11 `   
 
-Notice that 4 + 7 became 11   
-
+Notice that 4 + 7 became 11 .  Notice that the `+` command word takes the top item off the stack (and puts into some internal processor register or something) and then takes the next number off the top of the stack, and adds that number with the previous one; and then places the result back on the top of the stack.  Pretty much everything deals with the top of the stack in this manner.  FYI - the top of the stack is the fastest register on the processor, and the rest of the stack are the fastest memory locations for moving to and from the top of the stack.  All this fast moving happens behind the scenes, all we care about is what's on top of the stack.  There, now you know everything about FORTH.  Play with the stack until you stop worrying about the way the plus sign comes after the two addends.  
 
 
 Pop the top value off the stack and print it on the command line using the 'period' command word:
@@ -57,10 +56,10 @@ The return stack is used internally, mostly to keep track of what command is nex
 
 The Compiler Stack
 
-YRShell is one of the few FORTHs that implements a third stack.  Sal decided he needed this for the compiler, and the compiler uses theis during compile time.  At that, the stack is unused internally.  So now we can use it on our programs.  The compiler stack does not have the tricky limitations of the return stack, so it is much safer to use.  (What are the return stack limitations?  Look in the Brodie books, he explains it much better than I).
+YRShell is one of the few FORTHs that implements a third stack.  Sal decided he needed this for the compiler, and the compiler uses this compiler stack during compile time.  After that, the stack is unused internally.  So now we can use it on our programs.  The compiler stack does not have the tricky limitations of the return stack, so it is much safer to use.  (What are the return stack limitations?  Look in the Brodie books, he explains it much better than I).
 
 The compiler stack words are:  
-`c>` 'Take the top item off the compiler stack' (and put it on the top of the regular parameter stack) 
+`c>` 'Take the top item off the compiler stack' (and put it on the top of the regular parameter stack)   
 `>c` 'Put an item on the top of the compiler stack'   (usually from the top of the parameter stack)   
 
 Aside from this, there really isn't much else to using the stacks.  Pretty simple, and fun!  
