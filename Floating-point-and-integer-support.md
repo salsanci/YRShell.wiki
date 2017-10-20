@@ -4,6 +4,8 @@ Typically, FORTH only supports integer math.  In the old days, micro-processors 
 
 The current processor supports hardware float, and so does the compiler.  So Sal put it into YRShell.  There are only a couple of considerations for using float, its actually pretty easy once you get the hang of it.
 
+# Review: INTERGERS *
+
 First a refresher on integer math.  Type in several numbers separated by spaces:  
 
 `2` `4` `5` `<enter>`  
@@ -32,7 +34,7 @@ Use the 'period' command word to pop the top value off the stack and print it on
 
 You now know pretty much everthing you need to know about forth, except for the interesting stuff. 
 
-FLOAT  
+# FLOAT #  
 
 This section assumes you already know about using the stack and integer math operations. Go read that first if you have not done so already.  
 
@@ -70,7 +72,7 @@ Print the value on the stack using the 'print float' command word `.f`
 
 `8.888`  
 
-IS this not the coolest thing since blinking LEDs?
+__IS this not the coolest thing since blinking LEDs?__
 
 The command words for float subtraction, multiplication, and division are `f-` `f*` and `f/`.  Give them a try and play with these a while. 
 
