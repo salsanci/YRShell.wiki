@@ -26,7 +26,7 @@ Once again use the stack display command word to show the contents of the stack:
 
 Use the 'period' command word to pop the top value off the stack and print it on the command line:  
 
-`  . `  <enter>  
+`  . `  `<enter>`  
 
 `   9  `
 
@@ -62,7 +62,7 @@ Optional: Display the stack to show the 32 bit values
 
 Add the two values together using the 'float add' command word `f+`  
 
-`f+`  
+`f+`   `<enter>`  
 
 Print the value on the stack using the 'print float' command word `.f`  
 
