@@ -46,15 +46,15 @@ Pop the top value off the stack and print it on the command line using the 'peri
 
 ` 11 `  
 
-The Parameter Stack
+# The Parameter Stack #
 
 The stack you have been using is call the Parameter stack or simply 'the stack'.  We use this most of the time.  
 
-The Return Stack
+# The Return Stack #
 
 The return stack is used internally, mostly to keep track of what command is next as we execute a long string of (nested) commands.  The way the return stack works covered all over the Internet, try looking at the LEO BRODIE books on forth, they are free and quite fun.
 
-The Compiler Stack
+# The Compiler Stack #
 
 YRShell is one of the few FORTHs that implements a third stack.  Sal decided he needed this for the compiler, and the compiler uses this compiler stack internally during compile time.  After that, the stack is unused internally.  So now we can use it on our programs.  The compiler stack does not have the tricky limitations of the return stack, so it is much safer to use.  (What are the return stack limitations?  Look in the Brodie books, he explains it much better than I).
 
