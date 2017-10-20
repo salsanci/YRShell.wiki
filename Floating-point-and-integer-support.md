@@ -16,7 +16,7 @@ use the stack display command `st?` to display the stack contents.
 
 You will see a big integer with many digits.  This is the 32 bit integer representation of the value you entered.
 
-To print the value on the stack as a float use the 'print float' command `f.`
-`f.` <enter>
-Your value is displayed:
-`7.777` 
+To print the value on the stack as a float use the 'print float' command `f.`  
+`f.` <enter>  
+Your value is displayed:  
+`7.777`   
