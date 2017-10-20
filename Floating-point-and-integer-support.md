@@ -6,21 +6,21 @@ The current processor supports hardware float, and so does the compiler.  So Sal
 
 First a refresher on integer math.  Type in several numbers separated by spaces:  
 
-`2` `4` `5` <enter>  
+`2` `4` `5` `<enter>`  
 
 Using the stack display command word `st?` to nondestructively display the current stack contents:
 
-`st?` <enter>  
+`st?` `<enter>`  
 
-`  2   4    5 `  <enter>     
+`  2   4    5 `  `<enter>`     
 
 Now execute the add command word `+`:  
 
-`+`  <enter>  
+`+`  `<enter>`  
 
 Once again use the stack display command word to show the contents of the stack:  
 
-`st?` <enter>  
+`st?` `<enter>`  
 
 ` 2  9 `
 
@@ -38,16 +38,27 @@ This section assumes you already know about using the stack and integer math ope
 
 To enter a float value, simply type in digits with a decimal point and hit enter.  The input line accepts about 6 digits.
 
-`7.777` <enter>
+`7.777` `<enter>`
+
+use the stack display command `st?` to display the stack contents.
+
+`st?`
+
+You will see a big integer with many digits.  This is the 32 bit integer representation of the value you entered.
+
+To print the value on the stack as a float use the 'print float' command `f.`  
+`f.` <enter>  
+Your value is displayed:  
+`7.777`   
 
 To add two float values:
 
 Enter two float values as digits with a decimal point, and separate the values by either a space or on separate lines:  
 
-`1.111` `7.777` <enter>  
+`1.111` `7.777` `<enter>`  
 
 Optional: Display the stack to show the 32 bit values  
-`st?` <enter>  
+`st?` `<enter>`  
 
 Add the two values together using the 'float add' command word `f+`  
 
@@ -55,7 +66,7 @@ Add the two values together using the 'float add' command word `f+`
 
 Print the value on the stack using the 'print float' command word `.f`  
 
-`.f` <enter>  
+`.f` `<enter>`  
 
 `8.888`  
 
@@ -68,13 +79,3 @@ The command words for float subtraction, multiplication, and division are `f-` `
 
 
 
-use the stack display command `st?` to display the stack contents.
-
-`st?`
-
-You will see a big integer with many digits.  This is the 32 bit integer representation of the value you entered.
-
-To print the value on the stack as a float use the 'print float' command `f.`  
-`f.` <enter>  
-Your value is displayed:  
-`7.777`   
