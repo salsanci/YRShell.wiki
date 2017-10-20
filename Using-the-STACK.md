@@ -59,7 +59,11 @@ The Compiler Stack
 
 YRShell is one of the few FORTHs that implements a third stack.  Sal decided he needed this for the compiler, and the compiler uses theis during compile time.  At that, the stack is unused internally.  So now we can use it on our programs.  The compiler stack does not have the tricky limitations of the return stack, so it is much safer to use.  (What are the return stack limitations?  Look in the Brodie books, he explains it much better than I).
 
-The 
+The compiler stack words are:  
+`c>` 'Take the top item off the compiler stack' (and put it on the top of the regular parameter stack) 
+`>c` 'Put an item on the top of the compiler stack'   (usually from the top of the parameter stack)   
+
+Aside from this, there really isn't much else to using the stacks.  Pretty simple, and fun!  
 
 
 
