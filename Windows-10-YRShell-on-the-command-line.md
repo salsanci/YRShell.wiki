@@ -16,10 +16,6 @@ for the official microsoft instructions.  Here's a summary:
 
  - RIGHT CLICK on the displayed results, select "Open As Administrator" 
 
- - In the Administrator permissions power shell window enter this command:
-
-`Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux `
-
  - Click YES on the user permissions box
 
 - The `Administrator: Windows PowerShell` command line window opens.
@@ -28,6 +24,11 @@ NOTE:  the prompt should display as ` PS C:\Windows\system32> `
 
 If the prompt is different or there is an error message, something is wrong.  Check that you found the powersheel and that it was opened with administration permissions.
 
+ - In the Administrator permissions power shell window enter this command:
+
+`Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux `
+
+The module will do its work, and aask if you wish to restart the pc.  Accept the YES default.
 
 # Add the ubuntu (linux) subsystem: #
 
