@@ -6,7 +6,7 @@ This fine, we just want to use MAKE to compile a C source code program.
 
 Most windows installations are 1607 or above.  The currently shipping version is 1703, so your new laptop is OK.
 
-See [https://msdn.microsoft.com/en-us/commandline/wsl/install_guide]
+See <https://msdn.microsoft.com/en-us/commandline/wsl/install_guide>
 for the official microsoft instructions.  Here's a summary:
 
  - Click the windows (start menu) logo
