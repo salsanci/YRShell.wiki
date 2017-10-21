@@ -37,3 +37,17 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 <https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
 
 Note: If you are using a virtual installation of Win 10 and/or Win10 is not properly registered, you might not have access to the download from the winodws store.
+
+If you cannot access the "Get It" button on the windows store, you probably need to apply the "Fall UpGrade" to winodws 10, which of course requires a full re-install of windows 10.  
+
+From the windows 10 Download page,
+<https://www.microsoft.com/en-us/software-download/windows10>
+Select Download tool Now.
+
+Use the tool to create an windows.iso (I named it Windows10FallUpdaye2017.iso to be organized)
+
+Allow the tool to run
+
+(Continue after I figure this part out)....
+
+
