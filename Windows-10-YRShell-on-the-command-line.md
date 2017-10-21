@@ -62,9 +62,10 @@ Doxygen?
 # run MAKE #
 
 NOTE: the Slashes in the direcotry paths are backwards fro each other in windows and linux, so when navigating with `cd` we must change
- - Windows 10 `C:\Users\yrshell1703\Documents\Arduino\libraries\YRShell`
-to
- - Linux `cd C:/Users/yrshell1703/Documents/Arduino/libraries/YRShell`
+ - Windows 10 `C:\Users\yrshell1703\Documents\Arduino\libraries\YRShell`  
+to  
+ - Linux `cd C:/Users/yrshell1703/Documents/Arduino/libraries/YRShell`  
+
 (Continue after I figure this part out)....
 
 
