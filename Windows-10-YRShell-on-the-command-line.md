@@ -26,9 +26,7 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 
 <https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
 
-Note: If you are using a virtual installation of Win 10 and/or Win10 is not properly registered, you might not have access to the download from the winodws store.
-
-If you cannot access the "Get It" button on the windows store, you probably need to apply the "Fall UpGrade" to winodws 10, which of course requires a full re-install of windows 10.  
+Note: If do not have access to the "Get It" button on the windows store, you probably need to apply the "Fall UpGrade" to winodws 10, which of course requires a lengthy full re-install of windows 10.  
 
 # Upgrade Window 10 #
 
@@ -39,6 +37,18 @@ Select Download tool Now.
 Use the tool to create an windows.iso (I named it Windows10FallUpdaye2017.iso to be organized)
 
 Allow the tool to run
+
+Save as an external bootable USB (i.e. for a physical PC) or as an ISO (i.e. for a virtuabox virtual PC).  I'm doinf development on avirtual PC (so I don't trash my gaming rig) so I selected ISO.
+
+Boot the PC (virtual or physical) with the Windows10 image.  This take a while, and reboots several times.  You will have to log in at least once to complete the process. 
+
+# Install Ubuntu subsystem (second try) #
+
+From the Windows Store, add the ubuntu subsystem. Here is the direct link I used:
+
+<https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
+
+With the fall upgrade complete,
 
 (Continue after I figure this part out)....
 
