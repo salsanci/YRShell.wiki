@@ -50,7 +50,17 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 
 With the fall upgrade complete, the GET button now works.  Click the GET button and install.
 
-Select Launch.  The "installing" message is displayed. (I also selected pin to start, but maybe we don't want to use this installer again.  Check when install is complete) 
+Select Launch.  The "installing" message is displayed. Pin Ubuntu to start and to the Task Bar if you intend to use it often (that is, if you plan to run YRShell from the Windows command line). 
+
+Note: If you see the "component not installed" error message, you need to re-install the developer functions (at the top of this page) and/or reboot.  With Windows 10 -1607 I needed to re-install and reboot.  With Windows 10 1703 it worked the first time.
+
+# Do we need to install compiler? #
+
+build essential?
+Doxygen?
+
+# run MAKE #
+
 
 (Continue after I figure this part out)....
 
