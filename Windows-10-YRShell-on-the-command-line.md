@@ -48,7 +48,7 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 
 <https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
 
-With the fall upgrade complete,
+With the fall upgrade complete, the GET button now works.  Click the GET button and install.
 
 (Continue after I figure this part out)....
 
