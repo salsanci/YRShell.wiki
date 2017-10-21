@@ -18,7 +18,7 @@ for the official microsoft instructions.  Here's a summary:
 
  - Click YES on the user permissions box
 
-- The `Administrator: Windows PowerShell` command line window opens.
+The `Administrator: Windows PowerShell` command line window opens.
 
 NOTE:  the prompt should display as ` PS C:\Windows\system32> `
 
@@ -36,3 +36,4 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 
 `https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1`
 
+Note: If you are using a virtual installation of Win 10 and/or Win10 is not properly registered, you might not have access to the download from the winodws store.
