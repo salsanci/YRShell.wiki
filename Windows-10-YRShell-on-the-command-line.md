@@ -34,6 +34,6 @@ The module will do its work, and aask if you wish to restart the pc.  Accept the
 
 From the Windows Store, add the ubuntu subsystem. Here is the direct link I used:
 
-`https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1`
+<https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
 
 Note: If you are using a virtual installation of Win 10 and/or Win10 is not properly registered, you might not have access to the download from the winodws store.
