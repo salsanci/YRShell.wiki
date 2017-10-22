@@ -1,6 +1,6 @@
 Welcome to the YRShell wiki!
 
-YRShell is an interactive command shell for micro controllers.  It is currently being developed for the STM Nucleo-L476RG [Available frm DigiKEy] https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-L476RG/497-15881-ND/5347711) and has been run on the Arduino Due and Arduino MEGA2560.
+YRShell is an interactive command shell for micro controllers.  It is currently being developed for the STM Nucleo-L476RG [Available from DigiKey] (https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-L476RG/497-15881-ND/5347711) and has been run on the Arduino Due and Arduino MEGA2560.
 
 At present, we have the readme.md in the repository, which contains the initial setup instructions.
 
