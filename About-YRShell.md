@@ -8,7 +8,13 @@ The YRShell fills a similar role to the BASH (etc) shell on Linux, or the comman
 
 The YRShell interactive command line is very similar to the FORTH program language command line.  In fact, YRShell is a flavor of FORTH written in C. If you have used FORTH, in particular PropFORTH on the Parallax Propeller chip, YRShell should be very familiar. If not, it may be worth while to spend a quick afternoon to learn a bit about FORTH, it is quite fun and very useful (if you think an interactive command shell on a micro-controller is useful).
 
-Being written in C for the Arduino, YRShell is more or less compatible with any standard library written for the Arduino.  This means we can load a servo driver library, for example, and exercise the servo from the command line.  For example, `0 servo` can move the servo to the left position, `127 servo` can command the servo to the middle position, and `255 servo` can move the servo to the right position.  This is just an example, it might end up being a percentage 0-100%, or a sixteen bit number 0-65535 or anything else, depending on your needs at the time. 
+Being written in C for the Arduino, YRShell is more or less compatible with any standard library written for the Arduino.  This means we can load a servo driver library, for example, and exercise the servo from the command line.  For example,  
+`0 servo`  
+can move the servo to the left position,  
+`127 servo` 
+can command the servo to the middle position, and  
+`255 servo`  
+can move the servo to the right position.  This is just an example, it might end up being a percentage 0-100%, or a sixteen bit number 0-65535 or anything else, depending on your needs at the time. 
 
 Because it is written in C, the same YRShell source code can execute on any processor with a suitable C compiler, including the PC processor.  This means we can execute and test our applications directly on the PC, and so can you!  We might not be able to directly execute the Arduino sheild libraries until suitable drivers and simulations are written, but we certainly will be able to execute the YRShell code and the automated tests. This means we can do automated testing without occupying a physical Nucleo-64 board.  Nifty!  And you can take the automated test harness and modify it for your project! Another bonus!
 
