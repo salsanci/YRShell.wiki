@@ -1,10 +1,11 @@
 Welcome to the YRShell wiki!
 
-This is a test to see how well these wiki pages work.  
+YRShell is an interactive command shell for micro controllers.  It is currently being developed for the STM Nucleo-L476RG <https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-L476RG/497-15881-ND/5347711> and has been run on the Arduino Due and Arduino MEGA2560.
 
 At present, we have the readme.md in the repository, which contains the initial setup instructions.
-Sal has opted to use DOXYGEN to generate the source code documentation.
 
-Perhaps Prof-Braino should use this wiki page for further instructions?  
+Sal has opted to use DOXYGEN to generate the source code documentation. DOXYGEN will be useful if you plan to examine or modify the Arduino C source code.  Doxygen might not be necessary if you plan to leave the C source code alone, and use only the FORTH command line and scripting.
 
-I suppose i should try creating several pages on the wiki before i decide....
+This project will use the built in wiki to capture additional instructions and examples.
+
+Most of these pages will be written my Prof-Braino. Please let me know if you spot any errors or have additional questions.  In general, we do not attempt to create any page until that specific information is requested.
