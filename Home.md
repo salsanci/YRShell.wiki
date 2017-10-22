@@ -10,4 +10,4 @@ Sal has opted to use DOXYGEN to generate the source code documentation. DOXYGEN 
 
 This project will use the built in wiki to capture additional instructions and examples.
 
-Most of these pages will be written my Prof-Braino. Please let me know if you spot any errors or have additional questions.  In general, we do not attempt to create any page until that specific information is requested.
+Please let us know if you spot any errors or have additional questions.  In general, we do not attempt to create any page until that specific information is requested.
