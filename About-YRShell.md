@@ -11,7 +11,7 @@ The YRShell interactive command line is very similar to the FORTH program langua
 Being written in C for the Arduino, YRShell is more or less compatible with any standard library written for the Arduino.  This means we can load a servo driver library, for example, and exercise the servo from the command line.  For example,  
 `0 servo`  
 can move the servo to the left position,  
-`127 servo` 
+`127 servo`  
 can command the servo to the middle position, and  
 `255 servo`  
 can move the servo to the right position.  This is just an example, it might end up being a percentage 0-100%, or a sixteen bit number 0-65535 or anything else, depending on your needs at the time. 
