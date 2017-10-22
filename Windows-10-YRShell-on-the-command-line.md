@@ -56,6 +56,10 @@ Select Launch.  The "installing" message is displayed. Pin Ubuntu to start and t
 
 Note: If you see the "component not installed" error message, you need to re-install the developer functions (at the top of this page) and/or reboot.  With Windows 10 -1607 I needed to re-install and reboot.  With Windows 10 1703 it worked the first time.
 
+# need to see windows directories to find YRShell source code #
+
+What do I need to do to complete the BASH setup?
+
 # Do we need to install compiler? #
 
 build essential?
