@@ -1,8 +1,8 @@
 YRShell supports the standard IEEE floating point as provided by the processor and the compiler. 
 
-Typically, FORTH only supports integer math.  In the old days, micro-processors did not include floating point hardware, and special purpose external hardware to support float was expensive and ending up being slower than software float support.  (So we skipped float and did everything with nifty tricks using integer math). 
+Typically, FORTH only supports integer math.  In the old days, micro-processors did not include floating point hardware, and special purpose external hardware to support float was expensive and could end up being slower than software float support.  (So we would skip float and did everything with nifty tricks using integer math). 
 
-The current processor supports hardware float, and so does the compiler.  So Sal put it into YRShell.  There are only a couple of considerations for using float, its actually pretty easy once you get the hang of it.
+The current processor supports hardware floating point mathematical operations, and so does the compiler.  So Sal put float into YRShell.  There are only a couple of considerations for using float, its actually pretty easy once you get the hang of it.
 
 # Review: INTEGERS #
 
@@ -32,7 +32,7 @@ Use the 'period' command word to pop the top value off the stack and print it on
 
 `   9  `
 
-You now know pretty much everthing you need to know about forth, except for the interesting stuff. 
+You now know pretty much everything you need to know about forth, except for the interesting stuff. 
 
 # FLOAT #  
 
@@ -76,6 +76,7 @@ __IS this not the coolest thing since blinking LEDs?__
 
 The command words for float subtraction, multiplication, and division are `f-` `f*` and `f/`.  Give them a try and play with these a while. 
 
+NOTE:  If you enter float values, but use the integer math operations on them; or enter integer values and use the float mathematical operations on them, you will get weird results.  Don't mix integer and float, this will require special routines that might not be written yet. 
  
 
 
