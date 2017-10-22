@@ -84,17 +84,14 @@ Navigate to the YRShell directory using `ls` and `cd`.  Mine was already moved i
 
 `cd /mnt/c/Users/YRShell/Documents/Arduino/libraries/YRShell-master-20171022`
 
-# Do we need to install compiler? #
-
-build essential?
-Doxygen?
-
-# run MAKE #
-
-NOTE: the Slashes in the direcotry paths are backwards fro each other in windows and linux, so when navigating with `cd` we must change
+NOTE: the Slashes in the directory paths are backwards fro each other in windows and Linux, so when navigating with `cd` we must change
  - Windows 10 `C:\Users\yrshell1703\Documents\Arduino\libraries\YRShell`  
 to  
  - Linux `cd C:/Users/yrshell1703/Documents/Arduino/libraries/YRShell`  
+
+Doxygen?
+
+# run MAKE #
 
 (Continue after I figure this part out)....
 
