@@ -70,6 +70,16 @@ type the command `bash`
 
 This starts the Ubuntu Linux subsystem in a usable manner.
 
+# Install Linux Software #
+
+`sudo apt-get update`  
+`sudo apt-get upgrade`  
+`sudo apt-get install build-essential`  
+
+The last two take several minutes.
+
+# Compile YRShell.cpp #
+
 Navigate to the YRShell directory using `ls` and `cd`.  Mine was already moved int the Arduino libaries directory.
 
 `cd /mnt/c/Users/YRShell/Documents/Arduino/libraries/YRShell-master-20171022`
