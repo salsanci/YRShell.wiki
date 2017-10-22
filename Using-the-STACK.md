@@ -2,7 +2,7 @@
 
 The simplest way to something on the processor is to do it the processor's way.  The processor uses the stack.
 
-The stack is like a stack of pancakes on a plate.  When the plate is empty, there is nothing on the stack.  When you put a pancake on the plate, there is one item on the stack.  Putting another item on the stack covers up the previous item.  We and the process can only see the top item on the stack (mostly).  We remove items from the stack in the opposite order as we put them on; that is the first one on, will be the last one off; or last one on will be the first one off. We put items onto the top of the stack one at a time, and we take items off the top of the stack one at a time.  This is the only thing about forth that requires any thinking.  Aside from the other stuff.
+The stack is like a stack of pancakes on a plate.  When the plate is empty, there is nothing on the stack.  When you put a pancake on the plate, there is one item on the stack.  Putting another item on the stack covers up the previous item.  We and the processor can only see the top item on the stack (mostly).  We remove items from the stack in the opposite order as we put them on; that is the first one on, will be the last one off; or last one on will be the first one off. We put items onto the top of the stack one at a time, and we take items off the top of the stack one at a time.  This is the only thing about forth that requires any thinking.  Aside from the other stuff.
 
 Lets give it a whirl.  Fire up the FORTH command line, and hit enter a few times to see the `ok>` prompt:  
 `ok>`  
@@ -21,11 +21,11 @@ Enter the 'display stack contents' command word `st?`:
 
 `st?`  `<enter>`
 
-see your number displayed for you:  
+see your numbers displayed for you:  
 
 ` 3 ` ` 5 ` ` 13 ` `23` `199` ` 4 ` `7` 
 
-Enter the 'interger addition' command word `+`:   
+Enter the 'integer addition' command word `+`:   
 
 `+`  `<enter>`
 
