@@ -58,7 +58,9 @@ The directory should now contain the yrshell executable"
 
 # execute yrshell
 
-Execute the `yrshell` executable by tping its name. it takes no parameters at this writting.  Exit using CTL-C
+Execute the `yrshell` executable by taping its name. Notice that you must include the `./` unless you have modded your bash (to look in the current directory by default). YRShell takes no parameters at this writing.  
+
+Exit using CTL-C
 
 `./yshell`
 
