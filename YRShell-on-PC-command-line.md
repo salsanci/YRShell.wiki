@@ -97,13 +97,12 @@ Execute the `yrshell` executable by tping its name. it takes no parameters at th
     reset
 
 
-    YRShell Version 0.2  commit: 78504e33cf10b1fa1071dc3e787f7ddc654dda0d [78504e3]
-../utility/YRShellInterpreter.cpp     1308 COMMAND RESET
+    YRShell Version 0.2  commit: 78504e33cf10b1fa1071dc3e787f7ddc654dda0d [78504e3] ../utility/YRShellInterpreter.cpp     1308 COMMAND RESET
 
 
     bShell>^C
     ~/YRShell/build $ 
 
-
+Notice that the `>>>` command switches between three (by default) shell tasks.  Each shell command line is a separate FORTH command line with its own stacks and variable space. All the shell tasks in one command shell window can share a common dictionary.
 
 
