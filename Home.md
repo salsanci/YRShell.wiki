@@ -8,6 +8,6 @@ At present, we have the [readme.md](https://github.com/salsanci/YRShell/blob/mas
 
 Sal has opted to use DOXYGEN to generate the source code documentation. DOXYGEN will be useful if you plan to examine or modify the Arduino C source code.  Doxygen might not be necessary if you plan to leave the C source code alone, and use only the FORTH command line and scripting.
 
-This project will use the built in wiki to capture additional instructions and examples.
+This project will use GitHub's built-in wiki to capture additional instructions and examples.
 
 Please let us know if you spot any errors or have additional questions.  In general, we do not attempt to create any page until that specific information is requested.
