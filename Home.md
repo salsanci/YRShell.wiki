@@ -4,7 +4,7 @@ YRShell is an interactive command shell for micro controllers.  It is currently 
 
 YRShell is a FORTH command line.  It is the next evolution of [PropForth](http://forums.parallax.com/discussion/146693/propforth-v5-5-is-available-for-download). YRShell is developed to take advantage of newer parts with more resources.  YRShell should use most of the same FORTH programming concepts and techniques as any general FORTH, but we do not expect much code compatibility between code developed for different distinct hardware, due to the differences in hardware.  
 
-At present, we have the readme.md in the repository, which contains the initial setup instructions.
+At present, we have the [readme.md](https://github.com/salsanci/YRShell/blob/master/readme.md) in the repository, which contains the initial setup instructions.
 
 Sal has opted to use DOXYGEN to generate the source code documentation. DOXYGEN will be useful if you plan to examine or modify the Arduino C source code.  Doxygen might not be necessary if you plan to leave the C source code alone, and use only the FORTH command line and scripting.
 
