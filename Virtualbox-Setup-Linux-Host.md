@@ -24,13 +24,13 @@ Start the client
 install virtualbox guest extensions (at the bottom of the Devices > Optical drives window)
  
 add groups GUEST (virtual PC)
-`groups
-`sudo adduser $USER dialout`
-`sudo adduser $USER vboxsf`
-`sudo adduser $USER vboxusers`  (notice there is no such group on GUEST)
-`groups`  (notice groups were not yet added)
+    groups
+    sudo adduser $USER dialout
+    sudo adduser $USER vboxsf
+    sudo adduser $USER vboxusers  (notice there is no such group on GUEST)
+    groups  (notice groups were not yet added)
 [logout and log in again]
-`groups`  (notice groups have now been added)
+    groups   (notice groups have now been added)
 
 
 
