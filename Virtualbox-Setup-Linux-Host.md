@@ -9,13 +9,20 @@ Download
 On HOST Install virtualbox-5.1_5.1.28-117968~Ubuntu~xenial_amd64.deb
 
 add groups HOST (Physical PC)
-`groups`
-`sudo adduser $USER dialout`
-`sudo adduser $USER vboxsf`
-`sudo adduser $USER vboxusers`
-`groups`  (notice groups were not yet added)
+
+    groups
+
+    sudo adduser $USER dialout
+
+    sudo adduser $USER vboxsf  
+
+    sudo adduser $USER vboxusers
+
+    groups   (notice groups were not yet added)
+
 [logout and log in again]
-`groups`  (notice groups have now been added)
+
+    groups   (notice groups have now been added)
 
 Create a virtualbox Client using linuxmint-18.1-mate-64bit.iso
 
