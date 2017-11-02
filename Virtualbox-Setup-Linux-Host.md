@@ -14,6 +14,13 @@ add groups HOST (Physical PC)
 
     sudo adduser $USER dialout
 
+# Missing serial port
+
+If you are using virtual box and the serial port goes missing:  
+- the serial port can only be used by one machine at a time, either the physical machine or a virtual machine.
+- if the virtual machine can't see the serial port, check the Devices pull down at the top off the window, and look under USB.  Ensure there is a rule for `STMicroelectronics STM32 Link [0100]` and there is a check by it
+- if the physical machine cannot see the serial port, turn off the virtual machines (or just uncheck their USB filter for STM32
+
     sudo adduser $USER vboxsf  
 
     sudo adduser $USER vboxusers
