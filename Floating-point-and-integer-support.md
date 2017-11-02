@@ -76,7 +76,13 @@ __IS this not the coolest thing since blinking LEDs?__
 
 The command words for float subtraction, multiplication, and division are `f-` `f*` and `f/`.  Give them a try and play with these a while. 
 
-NOTE:  If you enter float values, but use the integer math operations on them; or enter integer values and use the float mathematical operations on them, you will get weird results.  Don't mix integer and float, this will require special routines that might not be written yet. 
+NOTE:  If you enter float values, but use the integer math operations on them; or enter integer values and use the float mathematical operations on them, you will get weird results.  Don't mix integer and float, this will require special routines.
+
+# Special Routines for Mixing Integer and Float  
+To convert an integer to float, use `i>f`  
+To convert float to integer, use `f>i`
+
+Notice that converting float to integer simply lops off the digits to the right of the decimal (mathematical truncate, without any rounding).
  
 
 
