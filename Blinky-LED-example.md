@@ -8,14 +8,15 @@ Notice that there are SEVERAL Blinky LED programs, pay attention that you are lo
 `Arduino IDE > File > Examples > 01. Basics > Blink`  
 When loaded, this routine will blink the built-in LED on the Arduino board (if the LED is present.  If the LED is not present for some reason, the control line will still go high and low).  
 
-2. The Default 
-multipleShells
-testShell
+2. The following YRShell examples blink the Arduino built-in LED:
+ - LEDShell
+ - multipleShells
+ - testShell
+We want to look at `LEDShell` for this example, as it contains specific commands for controlling the LED from the command line.  
 
-
-3. The YRShell example to blink the built-in LED is LEDShell.  In the git archive, it is located at: 
+3. The YRShell example to blink the built-in LED for this tutorial is LEDShell.  In the git archive, it is located at: 
 `/YRShell-20171105/examples/LedShell/LedShell.ino`  
-If you have moves the git archive to your Arduino directory, i the path to this file should be:  
+If you have moved the git archive to your Arduino directory, i the path to this file should be:  
 __Linux__ `/home/<user>/Arduino/libraries/YRShell/examples/LedShell/LedShell.ino`  
 __Windows 10__   `\Documents\Arduino\libraries\YRShell\examples\LedShell\LedShell.ino`  
 In the Arduino IDE, navigate to the example:  
