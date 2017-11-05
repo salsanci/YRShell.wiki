@@ -21,27 +21,35 @@ In the Arduino IDE, navigate to the example:
 Open the LEDShell Arduino sketch (program) into the Arduino IDE.  
 Notice lines ~76 to ~85.  These control the LED automatic flash rate, 100 ms (milliseconds) on and 100 ms (milliseconds) off.  
 
-Load the LEDShell example to the Nucleo board. using the check button and the arrow button in the Arduino IDE.  The LED wshould begin flashing.  
+Load the LEDShell example to the Nucleo board. using the check button and the arrow button in the Arduino IDE.  The LED should begin flashing.  
 
-From the ARduino IDE, open the serial Monitor:  
+From the Arduino IDE, open the serial Monitor:   
+
 `Arduino IDE > Tools > Serial Monitor  `
+
 Ensure the settings at the bottom of the window display `NewLine` and `115200 Baud`  
 
-Place your cursor at the top of the screen in the text input line.  Hit the `ENTER` key a few times to see the YRShell prompt change.  type in the word-list comaand ` wl `:  
+Place your cursor at the top of the screen in the text input line.  Hit the `ENTER` key a few times to see the YRShell prompt change.  type in the word-list command ` wl `:  
+
 ` YR00> wl `  
 
-This will disploay the current word list the exists in the YRShell dictionary. The list displays the newest entry first, and the oldest definition `space` comes out at the bottom of the list.   
-Notice at the very top the list, the newset definitions are:   
+This will display the current word list the exists in the YRShell dictionary. The list displays the newest entry first, and the oldest definition `space` comes out at the bottom of the list.   
+Notice at the very top the list, the newest definitions are:   
+
     `0x03 0x0001 0x6002 setLedState                             0x03 0x0000 0x6001 setLedControl  `  
 
 These words were added to the default dictionary for the blinky LED example (and might not be in other YRShell examples where they are not needed). 
 
 Make the LED STOP blinking by setting the automatic LED control word `setLedControl` to 0 ('off' or 'FALSE'):  
+
     ` 0 setLedControl`  
+
 Verify the LED stopped blinking.
 
 Make the LED START blinking again by setting the automatic LED control word `setLedControl`  to 1 ('on' or 'TRUE'):  
+
     ` 1 setLedControl`  
+
 Verify the LED started blinking.
 
 Turn the LED ON by by setting the automatic LED control word `setLedControl` to 0 ('off' or 'FALSE') and setting the LED state word `setLedState` to HIGH 'on':  
