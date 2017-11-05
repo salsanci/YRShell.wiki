@@ -46,7 +46,7 @@ Boot the PC (virtual or physical) with the Windows10 image.  This take a while, 
 
 # Install Ubuntu subsystem (second try) #
 
-From the Windows Store, add the ubuntu subsystem. Here is the direct link I used:
+From the Windows Store, add the Ubuntu subsystem. Here is the direct link I used:
 
 <https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
 
@@ -54,21 +54,21 @@ With the fall upgrade complete, the GET button now works.  Click the GET button 
 
 Select Launch.  The "installing" message is displayed. Pin Ubuntu to start and to the Task Bar if you intend to use it often (that is, if you plan to run YRShell from the Windows command line). 
 
-Note: If you see the "component not installed" error message, you need to re-install the developer functions (at the top of this page) and/or reboot.  With Windows 10 -1607 I needed to re-install and reboot.  With Windows 10 1703 it worked the first time.
+Note: If you see the "component not installed" error message, you need to re-install the developer functions (at the top of this page) and/or reboot.  With Windows 10-1607 I needed to re-install and reboot.  With Windows 10-1703 it worked the first time.
 
 Notice that using the PowerShell we can't see our directories using ls, etc.
 
-Close the windows POWER SHELL
+Close the POWERSHELL command prompt window
 
 # start BASH #
 
-Open a regualr windows command propmt window ( CMD )
+Open a regular windows command prompt window ( CMD )
 
 type the command `bash`
 
 `bash`
 
-This starts the Ubuntu Linux subsystem in a usable manner.
+This starts the Ubuntu Linux subsystem in a usable manner.  Noter that this is a Linux environment and makes Linux executables, the executable does not run under the ordinary windows command prompt.
 
 # Install Linux Software #
 
