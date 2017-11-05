@@ -15,62 +15,62 @@ When loaded, this routine will blink the built-in LED on the Arduino board (if t
 If you have moves the git archive to your Arduino directory, i the path to this file should be:  
 __Linux__ `/home/<user>/Arduino/libraries/YRShell/examples/LedShell/LedShell.ino`  
 __Windows 10__   `\Documents\Arduino\libraries\YRShell\examples\LedShell\LedShell.ino`  
-In the Arduino IDE, navigate to the example: 
+In the Arduino IDE, navigate to the example:  
 `Arduino IDE > File > Examples > YRShell > LEDShell`  
 
 Open the LEDShell Arduino sketch (program) into the Arduino IDE.  
 Notice lines ~76 to ~85.  These control the LED automatic flash rate, 100 ms (milliseconds) on and 100 ms (milliseconds) off.  
 
-Load the LEDShell example to the Nucleo board. using the check button and the arrow button in the Arduino IDE.  The LED wshould begin flashing.
+Load the LEDShell example to the Nucleo board. using the check button and the arrow button in the Arduino IDE.  The LED wshould begin flashing.  
 
 From the ARduino IDE, open the serial Monitor:  
-Arduino IDE > Tools > Serial Monitor  
+`Arduino IDE > Tools > Serial Monitor  `
 Ensure the settings at the bottom of the window display `NewLine` and `115200 Baud`  
 
 Place your cursor at the top of the screen in the text input line.  Hit the `ENTER` key a few times to see the YRShell prompt change.  type in the word-list comaand ` wl `:  
 ` YR00> wl `  
 
-This will disploay the current word list the exists in the YRShell dictionary. The list displays the newest entry first, and the oldest definition `space` comes out at the bottom of the list. 
-Notice at the very top the list, the newset definitions are:  
-`0x03 0x0001 0x6002 setLedState                             0x03 0x0000 0x6001 setLedControl  `  
+This will disploay the current word list the exists in the YRShell dictionary. The list displays the newest entry first, and the oldest definition `space` comes out at the bottom of the list.   
+Notice at the very top the list, the newset definitions are:   
+    `0x03 0x0001 0x6002 setLedState                             0x03 0x0000 0x6001 setLedControl  `  
 
 These words were added to the default dictionary for the blinky LED example (and might not be in other YRShell examples where they are not needed). 
 
 Make the LED STOP blinking by setting the automatic LED control word `setLedControl` to 0 ('off' or 'FALSE'):  
-` 0 setLedControl`  
+    ` 0 setLedControl`  
 Verify the LED stopped blinking.
 
 Make the LED START blinking again by setting the automatic LED control word `setLedControl`  to 1 ('on' or 'TRUE'):  
-` 1 setLedControl`  
+    ` 1 setLedControl`  
 Verify the LED started blinking.
 
 Turn the LED ON by by setting the automatic LED control word `setLedControl` to 0 ('off' or 'FALSE') and setting the LED state word `setLedState` to HIGH 'on':  
 
-` 1 setLedControl 1 setLedState` 
+    ` 1 setLedControl 1 setLedState` 
 
 Verify the LED is on.
 
 Turn the LED OFF by by setting the automatic LED control word `setLedControl` to 0 ('off' or 'FALSE') and setting the LED state word `setLedState` to LOW 'off':  
 
-` 1 setLedControl 0 setLedState` 
+    ` 1 setLedControl 0 setLedState` 
 
 Verify the LED is off.
 
 Define a new dictionary entry (FORTH program word definition) using the name `on`.  Notice that YRShell is DIFFERENT than standard FORTH in that new word colon definitions START with a colon but DO NOT end with a semi colon.  The enter key (or reaching the end of the input buffer) automatically terminates the definition.  
 
-`:  on 1 setLedControl 1 setLedState`
+    `:  on 1 setLedControl 1 setLedState`
 
 Enter the `on` command in the serial monitor input field.  Verify the LED lights and remains lit.
 
 Define a new dictionary entry (FORTH program word definition) using the name `off`.  Notice that YRShell is DIFFERENT than standard FORTH in that new word colon definitions START with a colon but DO NOT end with a semi colon.  The enter key (or reaching the end of the input buffer) automatically terminates the definition.  
 
-`: off 1 setLedControl 0 setLedState`
+    `: off 1 setLedControl 0 setLedState`
 
 Enter the `off` command in the serial monitor input field.  Verify the LED remains unlit.
 
 Define a new dictionary entry (FORTH program word definition) using the name `blink`.  Notice that YRShell is DIFFERENT than standard FORTH in that new word colon definitions START with a colon but DO NOT end with a semi colon.  The enter key (or reaching the end of the input buffer) automatically terminates the definition.  
 
-`: blink 0 setLedControl`
+    `: blink 0 setLedControl`
 
 Enter the `blink` command in the serial monitor input field.  Verify the LED begins blinking.
 
