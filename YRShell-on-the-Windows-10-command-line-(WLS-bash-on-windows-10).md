@@ -60,7 +60,7 @@ Notice that using the PowerShell we can't see our directories using ls, etc.
 
 Close the POWERSHELL command prompt window
 
-# start BASH #
+## start BASH ##
 
 Open a regular windows command prompt window ( CMD )
 
@@ -68,9 +68,11 @@ type the command `bash`
 
 `bash`
 
-This starts the Ubuntu Linux subsystem in a usable manner.  Noter that this is a Linux environment and makes Linux executables, the executable does not run under the ordinary windows command prompt.
+This starts the Ubuntu Linux subsystem in a usable manner.  
 
-# Install Linux Software #
+## Install Linux Software ##
+
+Install the Linux GNU tool chain to compile C and c++ source code.  Note that this is a Linux environment and makes Linux executables, the executable does not run under the ordinary windows command prompt.
 
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
@@ -78,7 +80,7 @@ This starts the Ubuntu Linux subsystem in a usable manner.  Noter that this is a
 
 The last two take several minutes.
 
-# Compile YRShell.cpp #
+## Compile YRShell.cpp ##
 
 Navigate to the YRShell directory using `ls` and `cd`.  Mine was already moved int the Arduino libaries directory.
 
@@ -91,7 +93,7 @@ to
 
 Doxygen?
 
-# run MAKE #
+### run MAKE ###
 
 (Continue after I figure this part out)....
 
