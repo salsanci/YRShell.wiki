@@ -9,6 +9,9 @@ Notice that there are SEVERAL Blinky LED programs, pay attention that you are lo
 When loaded, this routine will blink the built-in LED on the Arduino board (if the LED is present.  If the LED is not present for some reason, the control line will still go high and low).  
 
 2. The Default 
+multipleShells
+testShell
+
 
 3. The YRShell example to blink the built-in LED is LEDShell.  In the git archive, it is located at: 
 `/YRShell-20171105/examples/LedShell/LedShell.ino`  
@@ -78,7 +81,7 @@ Enter the `off` command in the serial monitor input field.  Verify the LED remai
 
 Define a new dictionary entry (FORTH program word definition) using the name `blink`.  Notice that YRShell is DIFFERENT than standard FORTH in that new word colon definitions START with a colon but DO NOT end with a semi colon.  The enter key (or reaching the end of the input buffer) automatically terminates the definition.  
 
-    `: blink 0 setLedControl`
+   - `: blink 0 setLedControl`
 
 Enter the `blink` command in the serial monitor input field.  Verify the LED begins blinking.
 
