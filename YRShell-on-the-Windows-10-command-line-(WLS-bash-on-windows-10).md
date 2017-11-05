@@ -14,13 +14,13 @@ See <https://msdn.microsoft.com/en-us/commandline/wsl/install_guide> for the off
 The `Administrator: Windows PowerShell` command line window opens.
 
 _NOTE:  the prompt should display as ` PS C:\Windows\system32> `  
-If the prompt is different or there is an error message, something is wrong.  Check that you found the powersheel and that it was opened with administration permissions._
+If the prompt is different or there is an error message, something is wrong.  Check that you found the powershell and that it was opened with administration permissions._
 
  - In the Administrator permissions power shell window enter this command:
 
 `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux `
 
-The module will do its work, and aask if you wish to restart the pc.  Accept the YES default.
+The module will do its work, and ask if you wish to restart the PC.  Accept the YES default.
 
 # Add the ubuntu (linux) subsystem: #
 
@@ -30,10 +30,10 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 
 Note: If do not have access to the "Get It" button on the windows store, you probably need to apply the "Fall UpGrade" to winodws 10, which of course requires a lengthy full re-install of windows 10.  
 
-# Upgrade Window 10 #
+## Upgrade Window 10 ##
 
-From the windows 10 Download page,
-<https://www.microsoft.com/en-us/software-download/windows10>
+From the windows 10 Download page,  
+<https://www.microsoft.com/en-us/software-download/windows10>  
 Select Download tool Now.
 
 Use the tool to create an windows.iso (I named it Windows10FallUpdaye2017.iso to be organized)
