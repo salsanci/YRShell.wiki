@@ -13,7 +13,7 @@ See <https://msdn.microsoft.com/en-us/commandline/wsl/install_guide> for the off
 
 The `Administrator: Windows PowerShell` command line window opens.
 
-_NOTE:  the prompt should display as ` PS C:\Windows\system32> `
+_NOTE:  the prompt should display as ` PS C:\Windows\system32> `  
 If the prompt is different or there is an error message, something is wrong.  Check that you found the powersheel and that it was opened with administration permissions._
 
  - In the Administrator permissions power shell window enter this command:
