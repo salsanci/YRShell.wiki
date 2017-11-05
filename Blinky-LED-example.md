@@ -81,7 +81,7 @@ Enter the `off` command in the serial monitor input field.  Verify the LED remai
 
 Define a new dictionary entry (FORTH program word definition) using the name `blink`.  Notice that YRShell is DIFFERENT than standard FORTH in that new word colon definitions START with a colon but DO NOT end with a semi colon.  The enter key (or reaching the end of the input buffer) automatically terminates the definition.  
 
-   - `: blink 0 setLedControl`
+   - `: blink 0 setLedControl
 
 Enter the `blink` command in the serial monitor input field.  Verify the LED begins blinking.
 
