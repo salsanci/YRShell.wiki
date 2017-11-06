@@ -1,6 +1,6 @@
 In windows 10 , we can turn on Linux developer terminal command line.
 
-NOTE: If you are running a virtual machine (e.g. Linux 18.1 host and a windows 10 client [virtualbox virtual machine] as I am), adding the Ubuntu subsystem to windows 10 client appears to BREAK the mapping to the host shared directories.  Dragging and dropping between host and client appears to still work, so this is not a show stopper.
+NOTE: If you are running a virtual machine (e.g. Linux 18.1 host and a windows 10 client [virtualbox virtual machine] as I am), adding the Ubuntu subsystem to windows 10 client appears to undo the mapping to the host shared directories.  Dragging and dropping between host and client will work again once Virtualbox Extensions are added again. 
 
 This allows developer command line functions, but generally NOT GUI functions.  This fine, we just want to use MAKE to compile a C source code program. Most windows installations are 1607 or above.  The currently shipping version is 1703, so your new laptop is OK.
 
