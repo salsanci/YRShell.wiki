@@ -81,6 +81,8 @@ VirtualBox users only: Note that if you are using virtualbox, the bi-directional
 
 The last two take several minutes.
 
+__OPTIONAL?__ install Doxygen
+
 ## Compile YRShell.cpp ##
 
 Navigate to the YRShell directory using `ls` and `cd`.  Mine was already moved int the Arduino libaries directory.
@@ -92,10 +94,36 @@ NOTE: the Slashes in the directory paths are backwards fro each other in windows
 to  
  - Linux `cd C:/Users/yrshell1703/Documents/Arduino/libraries/YRShell`  
 
-Doxygen?
 
 ### run MAKE ###
 
-(Continue after I figure this part out)....
+Navigate tot he /build directory:  
 
+    WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$  
+
+Run the `make` command:  
+
+    WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$  make  
+
+You should a long list of messages from the compile process:  
+
+>  WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$ make
+>  g++ -pthread  -c -o testall.o testall.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o testSupport.o testSupport.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../YRShell.o ../YRShell.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/IntervalTimer.o ../utility/IntervalTimer.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/Dictionary.o ../utility/Dictionary.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/YRShellInterpreter.o ../utility/YRShellInterpreter.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/Sliceable.o ../utility/Sliceable.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/HiResTimer.o ../utility/HiResTimer.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/BufferedSerial.o ../utility/BufferedSerial.cpp -I . -I /usr/include -std=c++11 -O3
+>  g++ -pthread  -c -o ../utility/HardwareSpecific.o ../utility/HardwareSpecific.cpp -I . -I /usr/include -std=c++11 -O3
+g++ -pthread   -o testall testall.o testSupport.o ../YRShell.o ../utility/IntervalTimer.o ../utility/Dictionary.o ../utility/YRShellInterpreter.o ../utility/Sliceable.o ../utility/HiResTimer.o ../utility/BufferedSerial.o ../utility/HardwareSpecific.o -I . -I /usr/include -std=c++11 -O3
+g++ -pthread  -c -o main.o main.cpp -I . -I /usr/include -std=c++11 -O3
+g++ -pthread   -o yrshell main.o ../YRShell.o ../utility/IntervalTimer.o ../utility/Dictionary.o ../utility/YRShellInterpreter.o ../utility/Sliceable.o ../utility/HiResTimer.o ../utility/BufferedSerial.o ../utility/HardwareSpecific.o -I . -I /usr/include -std=c++11 -O3
+doxygen > doxygen.log
+/bin/sh: 1: doxygen: not found
+Makefile:43: recipe for target 'doxygen.log' failed
+make: *** [doxygen.log] Error 127
+WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$ ./yrshell
 
