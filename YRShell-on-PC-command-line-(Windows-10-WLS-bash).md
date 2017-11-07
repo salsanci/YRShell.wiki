@@ -120,10 +120,9 @@ You should a long list of messages from the compile process:
     g++ -pthread  -c -o ../utility/HardwareSpecific.o ../utility/HardwareSpecific.cpp -I . -I /usr/include -std=c++11 -O3
     g++ -pthread   -o testall testall.o testSupport.o ../YRShell.o ../utility/IntervalTimer.o ../utility/Dictionary.o ../utility/YRShellInterpreter.o ../utility/Sliceable.o ../utility/HiResTimer.o ../utility/BufferedSerial.o ../utility/HardwareSpecific.o -I . -I /usr/include -std=c++11 -O3
     g++ -pthread  -c -o main.o main.cpp -I . -I /usr/include -std=c++11 -O3
-    g++ -pthread   -o yrshell main.o ../YRShell.o ../utility/IntervalTimer.o ../utility/Dictionary.o ../utility/YRShellInterpreter.o ../utility/Sliceable.o ../utility/HiResTimer.o ../utility/BufferedSerial.o ../utility/HardwareSpecific.o -I . -I /usr/include -std=c++11 -O3
-doxygen > doxygen.log
+    g++ -pthread   -o yrshell main.o ../YRShell.o ../utility/IntervalTimer.o ../utility/Dictionary.o ../utility    /YRShellInterpreter.o ../utility/Sliceable.o ../utility/HiResTimer.o ../utility/BufferedSerial.o ../utility/HardwareSpecific.o -I . -I /usr/include -std=c++11 -O3
+    doxygen > doxygen.log
     /bin/sh: 1: doxygen: not found
     Makefile:43: recipe for target 'doxygen.log' failed
     make: *** [doxygen.log] Error 127
     WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$ ./yrshell
-
