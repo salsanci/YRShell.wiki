@@ -83,6 +83,11 @@ The last two take several minutes.
 
 __OPTIONAL?__ install Doxygen
 
+    > doxygen-1.8.13-setup.exe   < -- NO this is the WIndows binary, we want Linux!!!!
+
+
+
+
 ## Compile YRShell.cpp ##
 
 Navigate to the YRShell directory using `ls` and `cd`.  Mine was already moved int the Arduino libaries directory.
