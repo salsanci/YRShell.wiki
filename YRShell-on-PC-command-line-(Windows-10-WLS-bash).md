@@ -28,7 +28,7 @@ From the Windows Store, add the ubuntu subsystem. Here is the direct link I used
 
 <https://www.microsoft.com/en-US/store/p/ubuntu/9nblggh4msv6?rtc=1>
 
-Note: If do not have access to the "Get It" button on the windows store, you probably need to apply the "Fall UpGrade" to winodws 10, which of course requires a lengthy full re-install of windows 10.  
+Note: If do not have access to the "Get It" button on the windows store, you probably need to apply the "Fall UpGrade" to windows 10, which of course requires a lengthy full re-install of windows 10.  If you already had FallUpGrade and the GET button is grayed out, repeat the PowerShell as Administrator step above.  Either it didn't 'take' the first time or the 'Run as Administrator' option was not selected. In any case I had to repeat the step to get a successful install at least one time.   
 
 ## Upgrade Window 10 ##
 
