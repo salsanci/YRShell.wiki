@@ -125,4 +125,26 @@ You should a long list of messages from the compile process:
     /bin/sh: 1: doxygen: not found
     Makefile:43: recipe for target 'doxygen.log' failed
     make: *** [doxygen.log] Error 127
+    WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$ 
+
+Run the yrshell executable you just compiled:
+
     WLS@DESKTOP-FO70F94:/mnt/c/Users/W10bash/Documents/YRShell-master-20171030/build$ ./yrshell
+
+Use the command `>>>` to switch between the multiple shell tasks:
+
+    YRShell Version 0.2  commit: 402509b000f660e1a7f622daf63f6b998fe6a9dd [402509b]
+    bShell>>>>
+    >>>
+    YRShell Version 0.2  commit: 402509b000f660e1a7f622daf63f6b998fe6a9dd [402509b]
+    HELO>>>>
+    >>>
+    YRShell Version 0.2  commit: 402509b000f660e1a7f622daf63f6b998fe6a9dd [402509b]
+    OK>>>>
+    >>>
+    bShell>>>>
+    >>>
+   HELO>
+
+
+Use CTL^C (control C) to exit from YRShell back to the regular Linux command line.
