@@ -85,7 +85,7 @@ __OPTIONAL?__ install Doxygen
 
     > doxygen-1.8.13-setup.exe   < -- NO this is the WIndows binary, we want Linux!!!!
 
-
+# Use the Linux install instructions for bin.tar.gz #
 
 
 ## Compile YRShell.cpp ##
