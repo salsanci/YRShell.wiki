@@ -56,10 +56,7 @@ Select **Launch**.  The "installing" message is displayed. Pin Ubuntu to start a
 
 Note: If you see the "component not installed" error message, you need to re-install the developer functions (at the top of this page) and/or reboot.  With Windows 10-1607 I needed to re-install and reboot.  With Windows 10-1703 it worked the first time.
 
-Notice that using the PowerShell we can't see our directories using ls, etc, **UNTIL** we cd to the first directory:
-
-    cd c:  
-
+Notice that using the PowerShell we can't see our directories using ls, etc, from this window. 
 
 Close the POWERSHELL command prompt window
 
