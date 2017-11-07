@@ -73,6 +73,7 @@ This starts the Ubuntu Linux subsystem in a usable manner.
 ## Install Linux Software ##
 
 Install the Linux GNU tool chain to compile C and c++ source code.  Note that this is a Linux environment and makes Linux executables, the executable does not run under the ordinary windows command prompt.
+VirtualBox users only: Note that if you are using virtualbox, the bi-directional drag and drop might not work after installing the Linux subsystem. If so, reload the Guest Extensions. 
 
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
