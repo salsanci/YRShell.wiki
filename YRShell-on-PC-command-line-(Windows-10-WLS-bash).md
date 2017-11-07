@@ -143,8 +143,8 @@ Use the command `>>>` to switch between the multiple shell tasks:
     OK>>>>
     >>>
     bShell>>>>
-    >>>
-   HELO>
+    >>>  
+    HELO>   
 
 
 Use CTL^C (control C) to exit from YRShell back to the regular Linux command line.
