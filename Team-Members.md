@@ -4,5 +4,6 @@ The YRShell Team
 
 **Prof-Braino** does documentation, and some regression testing.
 
+**caskaz** does lots of experiments, testing, and often contributes code. 
 
 
