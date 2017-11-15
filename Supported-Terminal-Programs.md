@@ -4,8 +4,11 @@ We prefer to have a single program that runs on OSx, Linux and windows, for supp
 
 Previously we used TeraTerm on Windows and minicon on Linux. 
 
-Now we are considering:
-https://en.wikipedia.org/wiki/Terminator_(terminal_emulator)
-https://en.wikipedia.org/wiki/PuTTY
-Qodem vhttp://qodem.sourceforge.net/ https://github.com/klamonte/qodem
+Now we are considering:  
+https://en.wikipedia.org/wiki/Terminator_(terminal_emulator)  
+https://en.wikipedia.org/wiki/PuTTY  
+Qodem vhttp://qodem.sourceforge.net/ https://github.com/klamonte/qodem  
+
+
+
 
