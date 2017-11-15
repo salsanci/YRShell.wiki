@@ -7,8 +7,9 @@ Terminator https://en.wikipedia.org/wiki/Terminator_(terminal_emulator)
 PuTTy https://en.wikipedia.org/wiki/PuTTY  
 Qodem http://qodem.sourceforge.net/ https://github.com/klamonte/qodem  
 
-PuTTy: Windows installer; Linux must compile from source code
-Terminator: 
+PuTTy: Windows.msi installer; Linux must compile from source code
+Terminator: on git hub, must compile from source
+Qodem: window.exe installer; linux tarfile
 
 
 
