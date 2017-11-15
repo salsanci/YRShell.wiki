@@ -7,7 +7,7 @@ Previously we used TeraTerm on Windows and minicon on Linux.
 Now we are considering:  
 https://en.wikipedia.org/wiki/Terminator_(terminal_emulator)  
 https://en.wikipedia.org/wiki/PuTTY  
-Qodem vhttp://qodem.sourceforge.net/ https://github.com/klamonte/qodem  
+Qodem http://qodem.sourceforge.net/ https://github.com/klamonte/qodem  
 
 
 
