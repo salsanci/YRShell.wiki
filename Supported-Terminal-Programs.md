@@ -11,6 +11,7 @@ PuTTy: Windows.msi installer; Linux must compile from source code
 Terminator: on git hub, must compile from source  
 Qodem: window.exe installer; linux tarfile  
 
-
+Results:
+Qodem: Could not get it to talk over the serial  port /dev/ttyACM0
 
 
