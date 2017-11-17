@@ -29,7 +29,7 @@ To update your local PC with this week's changes (from the development team on S
 
   - get Braino's documentation changes to DOC  
   
-        git pull doc`
+        git pull doc
 
   - push changes up to the doc branch
 
@@ -39,7 +39,7 @@ To update your local PC with this week's changes (from the development team on S
 	
     - (pushes my changes out for everybody else)
     
-    git push origin doc    
+    `git push origin doc`
   
 Sal merges our changes (if he accept them) into MASTER
 
