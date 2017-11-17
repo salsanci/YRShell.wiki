@@ -13,6 +13,7 @@ To see the current branch
     git branch  
 
 To create a new branch (to keep your changes separate from master)  
+__without the square brackets []__
 
     git checkout -b [name_of_your_new_branch]  
 
