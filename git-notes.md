@@ -1,8 +1,8 @@
 gitnotes  
 Notes for commonly used git commands  
-To set fresh with the project (you have no YRShell directory on your PC and want a fresh one)  
+To set fresh with the project (you have no YRShell directory on your PC and want a fresh one) 
 
-      git clone https://github.com/salsanci/YRShell.git  
+      git clone https://github.com/salsanci/YRShell.git 
 
 Move to the YRShell directory (created by git)  
     cd YRShell  
