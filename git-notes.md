@@ -43,4 +43,12 @@ To update your local PC with this week's changes (from the development team on S
   
 Sal merges our changes (if he accept them) into MASTER
 
+Check status of any file changes
+      `git status`
+
+commit todays changes to repository
+     `git commit -a`
+
+
+
 End git notes
