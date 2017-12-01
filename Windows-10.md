@@ -1,8 +1,12 @@
 Sal uses OSx on his PC, Braino uses Linux Mint 18.1 MATE on his PC. OSx and Linux are very similar, and anything Sal creates usually works on Linux with no changes.
 
-My PC is set up for dual boot, so I can also try Windows 10.  We have found that Windows 10 tends to be different than the Linux based OS's.  Even though neither of us particularly needs Windows 10, we will still try to support it, as a large number of Arduino uses have Windows systems.  
+Windows 10 has a different threading model, so the YRShell C++ source code does not compile under the windows compiler tools the same way as using GNU gcc build essential.  
 
-The very basic required software tool chain is the Arduino IDE.  The Arduino IDE is needed to (cross) compile the source code, and to build & load the firmware image on to the Nucleo (or Arduino) board hardware. 
+If you run Windows 10 and wish to run the automated testing and/or run YRShell from a PC command line, please try any of the following:
+
+ - Run a virtualbox Linux virtual machine.  Linux under virtualbox is straight forward.
+ - Run a DOCKER container instance. Docker container is included in the cloned repository. 
+ - Run Windows Linux Subsystem (WLS, or "bash under windows").  Note that using WLS, one must install ALL needed tools, including git, to the WSL bash environment. Its not difficult, but beyond the scope of this documentation. 
 
 In addition to the Arduino IDE, the tool chain can include 'optional' components:
  - Doxygen:  an application that auto generates source code documentation from the YRShell *.cpp and *.h files
@@ -11,17 +15,6 @@ In addition to the Arduino IDE, the tool chain can include 'optional' components
 
 Doxygen and Docker are available for OSx, Linux, and Windows, so these are not problem.  If you know how to download and install software for your OS, you can download and install these.
 
-The GNU GCC compiler is a different story.  This compiler is Linux based, and runs on Linux-base OSx and Mint MATE with no issues.  On windows, there are several options for compiler, and all of the them are just a little bit different in how use and results achieved.  The options (so far) are:
-  - Microsoft Visual Studio
-  - Cygwin
-  - Windows Linux Subsystem (WLS); also known as "bash on Windows".
-
-Bash on Windows is a very new method creates a Linux bash shell command window, and allows loading the GNU GCC compiler tools.  Unfortunately, the executable created is a Linux executable, and will only run from the bash window.  I have not found a way to create anative Windows executable from the bash shell.
-
-Cygwin is the old, established method of compiling Linux program on Windows.  This also create a Linux executable. 
-
-Microsoft Visual Studio appears to be the only method to create an executatble that will run natively on windows OS.  Unfortuantely, the tool is very different from the linux tools, and the source code is different. 
-
-We don't know if we can find a nice way to make the code smart enough to run on either machine with no changes.   For the time being , WLS (BASH) is the way to go, the code compiles and executes, but it must be used in the bash shell only, and cannot be run natively in the Windows environment. 
+The GNU GCC compiler is a different story.  This compiler is Linux based, and runs on Linux-base OSx and Mint MATE with no issues.  Unfortunately, the GNU GCC compiler does not work well under windows.  Windows Linux Subsystem (WLS); also known as "bash on Windows", is a very new method creates a Linux bash shell command window, and allows loading the GNU GCC compiler tools.  Unfortunately, the executable created is a Linux executable, and will only run from the bash window.  At present, YRShell will not support native execution from the Windows command prompt.
 
 
