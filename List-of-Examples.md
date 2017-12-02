@@ -17,6 +17,6 @@ The project is planned to contain a series of examples to demonstrate the use of
 **HM10** - generic HM10 blue tooth low energy module. Words added to talk over BLE.  
 **servo** - standard hobby servo.  Words added to control the position of a hobby servo.  
 
-**[AIY Vision Module](https://aiyprojects.withgoogle.com/vision)** This is a project that combines several functions.
+**[AIY Vision Module](https://aiyprojects.withgoogle.com/vision)** This is a project that combines several functions. The AIY module is a daughter to the Raspberry PI.  The AIY/PI section recognizes objects, faces etc; and identifies if the object is not centered.  The YRShell nucleo controls servos and or ste4pper motors to try to center the object in the AIY field of view. The does the "crunching" and the nucleo doe s the real time positioning.
 
 
