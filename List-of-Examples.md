@@ -17,3 +17,6 @@ The project is planned to contain a series of examples to demonstrate the use of
 **HM10** - generic HM10 blue tooth low energy module. Words added to talk over BLE.  
 **servo** - standard hobby servo.  Words added to control the position of a hobby servo.  
 
+**[AIY Vision Module](https://aiyprojects.withgoogle.com/vision)** This is a project that combines several functions.
+
+
