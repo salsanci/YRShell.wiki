@@ -12,8 +12,8 @@ The project is planned to contain a series of examples to demonstrate the use of
 
 # Planned Examples
 
-I2C - general communication protocol. words added to access I2C devices via FORTH script  
-1602 LCD shield - cheap 16 by 2 line of text LCD display with 6 buttons. Words added to edit the LCD display.  
-HM10 - cheap knock-off of the HM10 blue tooth low energy module. Words added to talk over BLE.  
-servo - standard hobby servo.  Words added to control the position of a hobby servo.  
+**I2C** - general communication protocol. words added to access I2C devices via FORTH script  
+**1602 LCD shield** - generic 16 by 2 line of text LCD display with 6 buttons. Words added to edit the LCD display.  
+**HM10** - generic HM10 blue tooth low energy module. Words added to talk over BLE.  
+**servo** - standard hobby servo.  Words added to control the position of a hobby servo.  
 
