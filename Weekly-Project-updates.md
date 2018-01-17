@@ -9,7 +9,7 @@ Then I rename the new clone repository to have today's date
 
 [ /home/(user)/Arduino/libraries/YRShell-20180113 ] 
 
-This way, I can use the Arduino IDE to navigate to the current examples
+This way, I can use the Arduino IDE to navigate to the current examples  
 Arduino IDE > File > Examples > YRShell-20180113 [way down at the bottom]
 
 This will show you the current "working" examples, just click and load and Bob's your uncle. 
