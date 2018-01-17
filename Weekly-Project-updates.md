@@ -4,7 +4,8 @@ I usually clone a fresh copy of the repository each week.  This ensures that I d
 
 git clone https://github.com/salsanci/YRShell.git
 
-Then I rename the new clone repository to have today's date [i.e. /home/(user)/YRShell-YYYMMDD ] and move it to my Arduino libraries directory.
+Then I rename the new clone repository to have today's date 
+[i.e. /home/(user)/YRShell-YYYMMDD ] and move it to my Arduino libraries directory.
 
 [ /home/(user)/Arduino/libraries/YRShell-20180113 ] 
 
